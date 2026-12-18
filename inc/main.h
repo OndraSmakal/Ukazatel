@@ -2,8 +2,26 @@
 #define MAIN_H
 
 #include <stm8s.h>
+#include "daughterboard.h"
 
 /******************   Pins    ******************************/
+#define L1_PORT DB_LED2_PORT
+#define L1_PIN DB_LED2_PIN
+#define L2_PORT DB_LED4_PORT
+#define L2_PIN DB_LED4_PIN
+#define L3_PORT DB_LED1_PORT
+#define L3_PIN DB_LED1_PIN
+
+#define BTN_SW_PORT DB_S1_PORT
+#define BTN_SW_PIN DB_S1_PIN
+#define BTN_PLUS_PORT DB_S2_PORT
+#define BTN_PLUS_PIN DB_S2_PIN
+#define BTN_MINUS_PORT DB_S3_PORT
+#define BTN_MINUS_PIN DB_S3_PIN
+
+
+
+
 // Discovery Board
 #ifdef STM8S003
 #define LED_PORT GPIOD
